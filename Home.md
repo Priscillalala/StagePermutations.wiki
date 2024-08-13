@@ -1,1 +1,1 @@
-Welcome to the StagePermutations wiki!
+Welcome to the Stage Variety wiki!
